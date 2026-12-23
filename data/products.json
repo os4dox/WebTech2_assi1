@@ -1,15 +1,14 @@
 [
   {
-    "id": "16cf9d97-fe58-4b9b-afad-5f45cca7f72d",
-    "name": "Wireless Mouse",
+    "id": "1",
+    "name": "Gaming Headset",
     "category": "Electronics",
-    "price": 20.99,
-    "inStock": true,
+    "price": 39.9,
     "createdAt": "2026-12-20T10:00:00.000Z",
-    "updatedAt": "2026-12-20T10:00:00.000Z"
+    "updatedAt": "2026-12-22T08:10:54.160Z"
   },
   {
-    "id": "983af412-6364-4575-9a14-e46a554620ca",
+    "id": "2",
     "name": "Mechanical Keyboard",
     "category": "Electronics",
     "price": 49.9,
@@ -18,7 +17,7 @@
     "updatedAt": "2026-12-20T10:01:00.000Z"
   },
   {
-    "id": "ad34ae12-a5ee-4a24-8bae-aad0d76eea55",
+    "id": "3",
     "name": "Coffee Mug",
     "category": "Kitchen",
     "price": 5,
@@ -27,7 +26,7 @@
     "updatedAt": "2026-12-20T10:02:00.000Z"
   },
   {
-    "id": "8a2df0fa-47bf-4fe4-8533-a67ab9d7cc5f",
+    "id": "4",
     "name": "Notebook A5",
     "category": "Stationery",
     "price": 2.25,
@@ -36,7 +35,7 @@
     "updatedAt": "2026-12-20T10:03:00.000Z"
   },
   {
-    "id": "b7a15bd4-af25-42f3-b81a-4a8fed05d5f7",
+    "id": "5",
     "name": "Desk Lamp",
     "category": "Home",
     "price": 10.99,
@@ -45,7 +44,7 @@
     "updatedAt": "2026-12-20T10:04:00.000Z"
   },
   {
-    "id": "38596dd5-1f74-4940-a7eb-0477a634216e",
+    "id": "6",
     "name": "Water Bottle",
     "category": "Kitchen",
     "price": 4.99,
@@ -54,7 +53,7 @@
     "updatedAt": "2026-12-20T10:05:00.000Z"
   },
   {
-    "id": "54b3625b-55b4-4035-967e-6523c1d5240b",
+    "id": "7",
     "name": "Headphones",
     "category": "Electronics",
     "price": 59.99,
@@ -62,11 +61,28 @@
     "updatedAt": "2026-12-20T11:45:36.364Z"
   },
   {
-    "id": "b0698c05-29e8-4eb6-b671-de6a38f4d3cb",
+    "id": "8",
     "name": "Headphones",
     "category": "Electronics",
     "price": 59.99,
     "createdAt": "2026-12-20T11:45:41.850Z",
     "updatedAt": "2026-12-20T11:45:41.850Z"
+  },
+  {
+    "id": "1edade96-0912-4484-a4dc-ffb51b737a63",
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 59.99,
+    "createdAt": "2026-12-22T08:10:03.244Z",
+    "updatedAt": "2026-12-22T08:10:03.244Z"
+  },
+  {
+    "id": "78b766f9-386c-40e7-870e-7ac908bb5905",
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 25,
+    "inStock": true,
+    "createdAt": "2026-12-22T08:10:25.431Z",
+    "updatedAt": "2026-12-22T08:10:25.431Z"
   }
 ]
